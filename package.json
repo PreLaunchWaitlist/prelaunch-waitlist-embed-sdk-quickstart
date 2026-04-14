@@ -1,0 +1,23 @@
+{
+  "name": "prelaunch-waitlist-embed-sdk-quickstart",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Quickstart guide for the PreLaunch Waitlist Embed SDK. Add a waitlist to any HTML, React, or 11ty site in seconds.",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "author": {
+    "name": "Jason Michaelwood"
+  },
+  "scripts": {
+    "dev": "eleventy --serve",
+    "build": "eleventy",
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.0.0",
+    "@eslint/js": "^9.0.0",
+    "eslint": "^9.0.0"
+  }
+}

@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# 11ty build output
+_site/
+
+# macOS
+.DS_Store
+
+# Environment / secrets — never commit your Project ID here
+.env
+.env.local
+
+# Editor
+.vscode/
+.idea/
+*.swp

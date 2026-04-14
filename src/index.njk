@@ -1,0 +1,260 @@
+---
+title: "Beacon — Know the moment something breaks"
+description: "Beacon gives indie teams beautiful, hosted status pages with real-time incident updates. Sign up to get early access."
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ title }}</title>
+  <meta name="description" content="{{ description }}" />
+
+  <!-- Tailwind CSS via CDN — no build step required -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50:  '#f0f9ff',
+              100: '#e0f2fe',
+              500: '#0ea5e9',
+              600: '#0284c7',
+              700: '#0369a1',
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <style type="text/tailwindcss">
+    @layer utilities {
+      .text-balance { text-wrap: balance; }
+    }
+  </style>
+</head>
+
+<body class="bg-white text-slate-800 antialiased">
+
+  <!-- ── Navigation ─────────────────────────────────────────────────── -->
+  <header class="sticky top-0 z-50 border-b border-slate-100 bg-white/90 backdrop-blur">
+    <nav class="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
+      <a href="#" class="flex items-center gap-2 font-semibold text-slate-900 text-lg">
+        <span class="flex h-7 w-7 items-center justify-center rounded-full bg-brand-500 text-white text-xs font-bold">B</span>
+        Beacon
+      </a>
+      <div class="flex items-center gap-6 text-sm text-slate-600">
+        <a href="#features" class="hidden sm:inline hover:text-slate-900 transition-colors">Features</a>
+        <a href="#waitlist" class="hidden sm:inline hover:text-slate-900 transition-colors">Early access</a>
+        <a
+          href="https://prelaunchwaitlist.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="rounded-full bg-brand-500 px-4 py-1.5 text-white font-medium hover:bg-brand-600 transition-colors"
+        >
+          Get started free
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ── Hero ───────────────────────────────────────────────────────── -->
+    <section class="mx-auto max-w-5xl px-6 py-20 text-center">
+      <div class="mx-auto max-w-3xl">
+        <span class="inline-block rounded-full bg-brand-50 px-4 py-1 text-sm font-medium text-brand-700 mb-6">
+          Currently in early access
+        </span>
+
+        <h1 class="text-balance text-5xl font-extrabold tracking-tight text-slate-900 sm:text-6xl leading-tight mb-6">
+          Know the moment<br class="hidden sm:block" />
+          something breaks
+        </h1>
+
+        <p class="text-balance text-xl text-slate-500 mb-10 leading-relaxed">
+          Beacon gives your indie SaaS a beautiful, hosted status page with real-time
+          incident alerts — so your users always know what's happening, not guessing.
+        </p>
+
+        <!-- ── Waitlist Form ─────────────────────────────────────────── -->
+        <!--
+          PreLaunch Waitlist embed — Step 3 of 3.
+          This form wires up to PLW.init() at the bottom of the file.
+          IDs must match formSelector and emailInputSelector exactly.
+          Docs: https://prelaunchwaitlist.com/docs/embed/#quickstart
+        -->
+        <div id="waitlist" class="mx-auto max-w-md">
+          <form
+            id="waitlist-form"
+            class="flex flex-col sm:flex-row gap-3"
+            novalidate
+          >
+            <input
+              id="email"
+              type="email"
+              name="email"
+              placeholder="you@example.com"
+              required
+              autocomplete="email"
+              class="flex-1 rounded-xl border border-slate-200 px-4 py-3 text-base text-slate-900 placeholder-slate-400 shadow-sm focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-500/20"
+            />
+            <button
+              type="submit"
+              class="rounded-xl bg-brand-500 px-6 py-3 font-semibold text-white shadow-sm hover:bg-brand-600 active:bg-brand-700 transition-colors whitespace-nowrap"
+            >
+              Join the waitlist
+            </button>
+          </form>
+
+          <p id="error-msg" class="mt-3 text-sm text-red-500 hidden"></p>
+
+          <p class="mt-4 text-sm text-slate-400">
+            No spam. No credit card. Unsubscribe any time. &nbsp;·&nbsp;
+            <a
+              href="https://prelaunchwaitlist.com/docs/embed/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="underline hover:text-slate-600 transition-colors"
+            >
+              Powered by PreLaunch Waitlist
+            </a>
+          </p>
+        </div>
+        <!-- ── End Waitlist Form ──────────────────────────────────────── -->
+      </div>
+    </section>
+
+    <!-- ── Social proof bar ──────────────────────────────────────────── -->
+    <div class="border-y border-slate-100 bg-slate-50 py-6">
+      <p class="text-center text-sm text-slate-500">
+        Trusted by indie makers building the next generation of tools
+      </p>
+    </div>
+
+    <!-- ── Features ──────────────────────────────────────────────────── -->
+    <section id="features" class="mx-auto max-w-5xl px-6 py-20">
+      <h2 class="text-center text-3xl font-bold text-slate-900 mb-4">
+        Everything a small team needs
+      </h2>
+      <p class="text-center text-lg text-slate-500 mb-14 max-w-xl mx-auto">
+        Status pages used to require DevOps know-how and a dedicated server. Beacon changes that.
+      </p>
+
+      <div class="grid gap-8 sm:grid-cols-3">
+
+        <div class="rounded-2xl border border-slate-100 bg-white p-7 shadow-sm">
+          <div class="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-brand-50 text-brand-600 text-xl">⚡</div>
+          <h3 class="mb-2 text-lg font-semibold text-slate-900">Real-time alerts</h3>
+          <p class="text-sm text-slate-500 leading-relaxed">
+            The moment an incident is posted, your subscribers get notified — no polling,
+            no delay. Keep users informed before they open a support ticket.
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-slate-100 bg-white p-7 shadow-sm">
+          <div class="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-brand-50 text-brand-600 text-xl">🎨</div>
+          <h3 class="mb-2 text-lg font-semibold text-slate-900">Fully branded pages</h3>
+          <p class="text-sm text-slate-500 leading-relaxed">
+            Custom domain, your logo, your colours. Visitors never see our branding — just a
+            clean, professional status page that matches your product.
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-slate-100 bg-white p-7 shadow-sm">
+          <div class="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-brand-50 text-brand-600 text-xl">🔧</div>
+          <h3 class="mb-2 text-lg font-semibold text-slate-900">Zero infrastructure</h3>
+          <p class="text-sm text-slate-500 leading-relaxed">
+            No servers to manage, no cron jobs to babysit. Beacon is fully hosted so you
+            can ship faster and focus on building your actual product.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ── Final CTA ─────────────────────────────────────────────────── -->
+    <section class="bg-brand-500 py-20 text-white text-center">
+      <div class="mx-auto max-w-2xl px-6">
+        <h2 class="text-3xl font-bold mb-4">Be first through the door</h2>
+        <p class="text-brand-100 text-lg mb-8">
+          We're rolling out access in waves. Get on the list now and you'll be
+          among the first to flip the switch.
+        </p>
+        <a
+          href="#waitlist"
+          class="inline-block rounded-xl bg-white px-8 py-3 font-semibold text-brand-600 hover:bg-brand-50 transition-colors shadow-sm"
+        >
+          Grab your spot →
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── Footer ────────────────────────────────────────────────────── -->
+  <footer class="border-t border-slate-100 py-10">
+    <div class="mx-auto max-w-5xl px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-400">
+      <span>© 2026 Beacon. All rights reserved.</span>
+      <span>
+        Waitlist powered by
+        <a
+          href="https://prelaunchwaitlist.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="underline hover:text-slate-600 transition-colors"
+        >
+          PreLaunch Waitlist
+        </a>
+      </span>
+    </div>
+  </footer>
+
+  <!--
+    ════════════════════════════════════════════════════════════════════
+    PreLaunch Waitlist SDK — 3-step integration
+    ════════════════════════════════════════════════════════════════════
+
+    STEP 1 — Get your Project ID
+    Sign in to https://app.prelaunchwaitlist.com/, open your project,
+    and copy the Project ID shown at the top of the page.
+
+    STEP 2 — Paste this snippet just before </body> (already done ✓)
+
+    STEP 3 — Replace YOUR_PROJECT_ID below with the ID you copied.
+
+    Full docs: https://prelaunchwaitlist.com/docs/embed/
+    Init options: https://prelaunchwaitlist.com/docs/embed/#init-options
+    Callbacks:    https://prelaunchwaitlist.com/docs/embed/#callbacks
+    ════════════════════════════════════════════════════════════════════
+  -->
+
+  <script src="https://prelaunchwaitlist.com/v1/plw.js"></script>
+
+  <script>
+    PLW.init({
+      projectId: 'YOUR_PROJECT_ID',       // ← replace with your Project ID
+      formSelector:       '#waitlist-form',
+      emailInputSelector: '#email',
+
+      onSuccess() {
+        document.getElementById('waitlist-form').outerHTML =
+          '<div class="rounded-xl border border-brand-100 bg-brand-50 px-6 py-5 text-brand-700 font-medium text-base">' +
+          '🎉 You\'re on the list! We\'ll be in touch when early access opens.' +
+          '</div>';
+      },
+
+      onError(err) {
+        const msg = document.getElementById('error-msg');
+        msg.textContent = 'Something went wrong — please try again.';
+        msg.classList.remove('hidden');
+        console.error('[PreLaunch Waitlist]', err);
+      },
+    });
+  </script>
+
+</body>
+</html>
